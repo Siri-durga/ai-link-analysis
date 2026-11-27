@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "error": {
+    "code": "SSRF_BLOCKED",
+    "message": "SSRF protection blocked URL: Resolved IP '169.254.169.254' for host '169.254.169.254' is within a private or blocked range.",
+    "details": null
+  }
+}

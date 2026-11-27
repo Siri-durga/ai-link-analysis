@@ -1,0 +1,7 @@
+{
+  "status": "healthy",
+  "environment": "development",
+  "primary_model": "gemini-2.0-flash",
+  "fallback_model": "gemini-1.5-flash",
+  "has_gemini_key": false
+}

@@ -1,0 +1,21 @@
+INFO:     Started server process [24260]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61773 - "GET /health HTTP/1.1" 200 OK
+2026-11-27 10:48:37,899 [WARNING] link_analysis.api: Extraction error occurred: [SSRF_BLOCKED] SSRF protection blocked URL: Resolved IP '169.254.169.254' for host '169.254.169.254' is within a private or blocked range.
+INFO:     127.0.0.1:61773 - "POST /link-analysis HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61773 - "POST /link-analysis HTTP/1.1" 422 Unprocessable Entity
+2026-11-27 10:48:38,140 [INFO] httpx: HTTP Request: GET https://fastapi.tiangolo.com/ "HTTP/1.1 200 OK"
+2026-11-27 10:48:38,729 [INFO] httpx: HTTP Request: GET https://fastapi.tiangolo.com/features/ "HTTP/1.1 200 OK"
+2026-11-27 10:48:38,754 [INFO] httpx: HTTP Request: GET https://fastapi.tiangolo.com/about/ "HTTP/1.1 200 OK"
+2026-11-27 10:48:38,872 [WARNING] link_analysis.llm: No GEMINI_API_KEY configured. Using deterministic fallback/mock generator.
+INFO:     127.0.0.1:61773 - "POST /link-analysis HTTP/1.1" 200 OK
+2026-11-27 10:48:40,801 [INFO] httpx: HTTP Request: GET https://fastapi.tiangolo.com/ "HTTP/1.1 200 OK"
+2026-11-27 10:48:41,242 [INFO] httpx: HTTP Request: GET https://fastapi.tiangolo.com/about/ "HTTP/1.1 200 OK"
+2026-11-27 10:48:41,291 [INFO] httpx: HTTP Request: GET https://fastapi.tiangolo.com/features/ "HTTP/1.1 200 OK"
+2026-11-27 10:48:41,345 [INFO] link_analysis.analysis: Serving analysis from cache for: https://fastapi.tiangolo.com/
+INFO:     127.0.0.1:61773 - "POST /link-analysis HTTP/1.1" 200 OK
+2026-11-27 10:48:41,553 [INFO] httpx: HTTP Request: GET https://example.com/ "HTTP/1.1 200 OK"
+2026-11-27 10:48:41,562 [WARNING] link_analysis.llm: No GEMINI_API_KEY configured. Using deterministic fallback/mock generator.
+INFO:     127.0.0.1:61773 - "POST /link-analysis HTTP/1.1" 200 OK
